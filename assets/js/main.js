@@ -1176,7 +1176,7 @@ stdout_val = sys.stdout.getvalue()
             </button>
             <div className="border-t border-gray-100 dark:border-gray-800 my-1"></div>
             <a
-                href="mailto:arunthomas04042001@gmail.com"
+                href="mailto:arunthomashyd@gmail.com"
                 className="flex items-center px-4 py-3 sm:py-2 text-sm text-gray-700 dark:text-gray-200 hover:bg-gray-100 dark:hover:bg-gray-800 w-full text-left transition-colors"
                 onClick={() => setIsMenuOpen(false)}
             >

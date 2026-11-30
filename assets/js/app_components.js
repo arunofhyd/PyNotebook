@@ -170,7 +170,7 @@ const AuthScreen = ({ onLogin, onGuest }) => {
                 </section>
 
                 <footer className="text-center mt-8">
-                    <a href="mailto:arunthomas04042001@gmail.com" className="inline-flex items-center gap-2 text-sm text-gray-600 hover:text-blue-600 transition-colors dark:text-gray-400 dark:hover:text-blue-400">
+                    <a href="mailto:arunthomashyd@gmail.com" className="inline-flex items-center gap-2 text-sm text-gray-600 hover:text-blue-600 transition-colors dark:text-gray-400 dark:hover:text-blue-400">
                         <i className="fas fa-envelope"></i>
                         Contact Developer
                     </a>
